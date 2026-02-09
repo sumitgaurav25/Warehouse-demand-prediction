@@ -1,0 +1,14 @@
+[project]
+name = "warehouse-demand-prediction"
+version = "0.1.0"
+description = "Predict warehouse/supermarket demand for fast-moving and slow-moving products"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "scikit-learn>=1.3.0",
+    "xgboost>=2.0.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+]
